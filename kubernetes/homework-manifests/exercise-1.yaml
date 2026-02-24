@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: public.ecr.aws/nginx/nginx:1.29-alpine-amd6
+        image: public.ecr.aws/nginx/nginx:1.29-alpine-amd64
 
         imagePullPolicy: IfNotPresent
 

@@ -20,8 +20,6 @@ spec:
         app: exercise-2
         version: "1.0"
     spec:
-      nodeSelector:
-        node: broken-nodes
       containers:
       - name: nginx
         image: public.ecr.aws/nginx/nginx:1.29-alpine-amd64
@@ -37,7 +35,7 @@ spec:
         - name: ENVIRONMENT
           valueFrom:
             configMapKeyRef:
-              name: exercise-2
+              name: exercise-2-config
               key: ENVIRONMENT
 
         resources:
